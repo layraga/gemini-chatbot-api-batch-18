@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LayRaga AI Chatbot Asik</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="https://i.ibb.co.com/mCxdQt83/logo.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://i.ibb.co.com/mCxdQt83/logo.png">
+  <link rel="icon" type="image/png" sizes="180x180" href="https://i.ibb.co.com/mCxdQt83/logo.png">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="header-content">
+        <div class="logo">
+          <!-- LOGO KUSTOM -->
+          <img src="https://i.ibb.co.com/mCxdQt83/logo.png" alt="Logo LayRaga AI" />
+        </div>
+        <div>
+          <div class="title">LayRaga AI</div>
+          <div class="subtitle">Asisten Gaul, Santai, dan Multitalenta</div>
+        </div>
+      </div>
+      <div class="status">
+        <div class="status-dot"></div>
+        <span>Online</span>
+      </div>
+    </div>
+    
+    <div id="chat-box" class="chat-box">
+      <div class="welcome-message">
+        <h2>Halo! Saya LayRaga AI 🤖</h2>
+        <p>Gimana kabarmu? Aku siap nih nemenin kamu ngobrol, nanya-nanya, atau analisis foto/file yang kamu upload. Santai aja, ya!</p>
+      </div>
+    </div>
+    
+    <!-- Bagian input dan upload file -->
+    <form id="chat-form" class="input-area">
+      <!-- Input file yang tersembunyi -->
+      <input type="file" id="file-input" accept="image/*, .txt, .pdf, .docx" style="display: none;" />
+      
+      <!-- Tombol untuk memicu input file -->
+      <button type="button" id="upload-button" class="action-button">
+        <i class="fas fa-paperclip"></i>
+      </button>
+
+      <!-- Area untuk menampilkan preview file yang diupload -->
+      <div id="file-preview-container" class="file-preview-container" style="display: none;">
+        <span id="file-name" class="file-name"></span>
+        <button type="button" id="clear-file" class="clear-file-button"><i class="fas fa-times"></i></button>
+      </div>
+      
+      <input type="text" id="user-input" placeholder="Ketik pesan kamu, atau tambahkan file/foto di samping..." autocomplete="off" required />
+      <button type="submit" class="send-button">
+        <span>Kirim</span>
+        <i class="fas fa-paper-plane"></i>
+      </button>
+    </form>
+  </div>
+  <!-- Modal untuk notifikasi/alert -->
+  <div id="custom-modal" class="modal">
+    <div class="modal-content">
+        <p id="modal-message"></p>
+        <button id="modal-close-button">Oke</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
